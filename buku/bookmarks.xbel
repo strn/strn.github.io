@@ -2171,4 +2171,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>AI Roadmap: A Beginner Friendly Progressive Guide to Building Production-Ready AI Systems</title>
         <desc>AI Roadmap: A Beginner Friendly Progressive Guide to Building Production-Ready AI Systems Master the essentials of AI development and build intelligent systems that deliver real impact If you don&#8217;t &#8230;</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@gopi_ck/20-apis-every-backend-developer-should-build-and-the-real-interview-questions-961ff3677df8?sk=825af2b408d5e5798a0f601682f70d16" TAGS="api,dev">
+        <title>20 APIs Every Backend Developer Should Build (And the Real Interview Questions)</title>
+        <desc>Build 20 real-world backend APIs every software engineer should master. Learn REST, system design, scalable architecture, and practice interview questions with PracHub.</desc>
+    </bookmark>
 </xbel>
