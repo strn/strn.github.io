@@ -2175,4 +2175,40 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>20 APIs Every Backend Developer Should Build (And the Real Interview Questions)</title>
         <desc>Build 20 real-world backend APIs every software engineer should master. Learn REST, system design, scalable architecture, and practice interview questions with PracHub.</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@theipocmwanderer/446085b12cb4?sk=27b9dd1dbdc39519180546abbc21d188" TAGS="ai,concepts,dev">
+        <title>The Complete AI Engineering Roadmap (2026): From Python to AI Agents</title>
+        <desc>&#8220;&#8221; is published by Chandana in Tech Trek with Tech Chick.</desc>
+    </bookmark>
+    <bookmark href="https://levelup.gitconnected.com/what-a-good-spec-looks-like-in-spec-driven-development-7f56eb6b08c0?sk=903cdad9c382ba361bcc4cacedc51826" TAGS="ai,dev,spec">
+        <title>What a Good Spec Looks Like in Spec-Driven Development</title>
+        <desc>What a Good Spec Looks Like in Spec-Driven Development The format I use, why each section exists, and what I lost on a project where I skipped it. Spec-driven development gets a lot of pushback &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.agenticaivantage.com/agentic-ai-pattern-learning-adaptation-637785c23c74" TAGS="agentic,ai,concepts,dev">
+        <title>Agentic AI Pattern: Learning &amp; Adaptation - Freedium</title>
+        <desc>Note: This article is a part of the Cognitive Governance Matrix: 25 Design Patterns for Production-Grade Agentic AI</desc>
+    </bookmark>
+    <bookmark href="https://python.plainenglish.io/stop-building-ai-agents-from-scratch-12-github-repositories-that-will-save-you-hours-9cedfd3aab78?sk=d81473f468845944efef3997a8d673e0" TAGS="agentic,ai,dev,python">
+        <title>Stop Building AI Agents From Scratch: 12 GitHub Repositories That Will Save You Hours</title>
+        <desc>Stop Building AI Agents From Scratch: 12 GitHub Repositories That Will Save You Hours The short answer: you almost never need to write your own agent loop in 2026. Twelve open source repos already &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/@anubhavgoyal101/96a65f41b96c?sk=f3361599bdf52b4de3773e276e967bbc" TAGS="ai,dev,llm">
+        <title>10 Silent Defaults That Make Your Local LLM Look Dumber Than It Is</title>
+        <desc>10 Silent Defaults That Make Your Local LLM Look Dumber Than It Is If your local model forgets things or replies with nothing, it may never have seen your full prompt. Ollama, llama.cpp and Open &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/@gaddamnaveen192/how-a-simple-docker-makefile-saved-my-team-hundreds-of-hours-5146e6cbd857?sk=5c6ea5237295c703b3ec7cab3914368e" TAGS="code,dev,make">
+        <title>How a Simple Docker Makefile Saved My Team Hundreds of Hours</title>
+        <desc>How a Simple Docker Makefile Saved My Team Hundreds of Hours Makefile in Spring Boot &#8212; Run Docker Commands Like a Pro with Java 25 and Spring Boot 4 Free Link I joined a project last year where &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/@azsim25/the-1-billion-jarvis-dream-just-got-an-open-source-alternative-4f0d81895fc0?sk=9f3733947fc3bbb19a2aefafac097f82" TAGS="agentic,ai,dev">
+        <title>The $1 Billion Jarvis Dream Just Got an Open-Source Alternative</title>
+        <desc>The $1 Billion Jarvis Dream Just Got an Open-Source Alternative Stanford&#8217;s OpenJarvis lets you build a personal AI assistant on your own hardware. Here&#8217;s what it can do, what it costs, and &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://levelup.gitconnected.com/build-your-own-local-ai-qa-engineer-with-docker-ollama-librechat-and-playwright-mcp-1a254fab91d0?sk=7e21c8e0edd3597bf6453d0a6442668b" TAGS="agentic,ai,dev,mcp">
+        <title>Build Your Own Local AI QA Engineer with Docker, Ollama, LibreChat, and Playwright MCP</title>
+        <desc>Learn how to build a completely local AI-powered QA Automation Engineer using Docker, Ollama, Qwen3:8b, LibreChat, and Playwright MCP.</desc>
+    </bookmark>
+    <bookmark href="https://pub.towardsai.net/beyond-the-71x-benchmark-knowledge-graphs-for-coding-agents-graphify-and-rivals-compared-c835177a3b55?sk=68e14268664f624aea49c80f7df5a093" TAGS="ai,claude,code,dev">
+        <title>Knowledge-Graph Skills for Claude Code and Codex: Graphify and Rivals Compared</title>
+        <desc>Knowledge-Graph Skills for Claude Code and Codex: Graphify and Rivals Compared Skip the token-multiple arms race entirely and pick a knowledge-graph tool the way you&#8217;d pick a database. Every &#8230;</desc>
+    </bookmark>
 </xbel>
