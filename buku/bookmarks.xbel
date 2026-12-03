@@ -2215,4 +2215,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>I Built a Self-Updating Codebase Knowledge Graph With Google&#8217;s OKF</title>
         <desc>I Built a Self-Updating Codebase Knowledge Graph With Google&#8217;s OKF I used to think a bigger context window would fix my agent&#8217;s memory problem. It didn&#8217;t. It just made the mistake more &#8230;</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@cyber-ninjaaa/how-to-secure-your-linux-server-the-blue-team-way-03f89ec1fcb2" TAGS="dev">
+        <title>How to Secure Your Linux Server The Blue Team Way</title>
+        <desc>How to Secure Your Linux Server The Blue Team Way I spent years breaking into servers. Finding weak SSH configs. Exploiting outdated packages. Cracking weak passwords. Then I switched sides. Started &#8230;</desc>
+    </bookmark>
 </xbel>

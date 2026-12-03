@@ -2211,4 +2211,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Knowledge-Graph Skills for Claude Code and Codex: Graphify and Rivals Compared</title>
         <desc>Knowledge-Graph Skills for Claude Code and Codex: Graphify and Rivals Compared Skip the token-multiple arms race entirely and pick a knowledge-graph tool the way you&#8217;d pick a database. Every &#8230;</desc>
     </bookmark>
+    <bookmark href="https://pub.towardsai.net/i-built-a-self-updating-codebase-knowledge-graph-with-googles-okf-6ac1b16ef93a?sk=226c8aab2c5344613ce1157011a3bbc6" TAGS="ai,dev,okf">
+        <title>I Built a Self-Updating Codebase Knowledge Graph With Google&#8217;s OKF</title>
+        <desc>I Built a Self-Updating Codebase Knowledge Graph With Google&#8217;s OKF I used to think a bigger context window would fix my agent&#8217;s memory problem. It didn&#8217;t. It just made the mistake more &#8230;</desc>
+    </bookmark>
 </xbel>
