@@ -2227,4 +2227,12 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>12 Linux and Equivalent Windows Commands Every Beginner and Hacker Needs to Know</title>
         <desc>12 Linux and Equivalent Windows Commands Every Beginner and Hacker Needs to Know The same 12 commands ands process done on Kali and on Windows, side by side, with the security trick hiding inside &#8230;</desc>
     </bookmark>
+    <bookmark href="https://levelup.gitconnected.com/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407?sk=f53d2c913d5eec619f3259d48a8c0a80" TAGS="agentic,ai,dev">
+        <title>30 AI Agents Every AI Engineer Must Build</title>
+        <desc>&#8220;&#8221; is published by Fareed Khan in Level Up Coding.</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/data-science-collective/stop-buying-ai-agents-start-building-harnesses-3ee9740ffe23" TAGS="agentic,ai,claude,dev,harness,mcp">
+        <title>Stop Buying AI Agents. Start Building Harnesses.</title>
+        <desc>&#8220;&#8221; is published by Andrii Tkachuk in Data Science Collective.</desc>
+    </bookmark>
 </xbel>

@@ -2219,4 +2219,12 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>How to Secure Your Linux Server The Blue Team Way</title>
         <desc>How to Secure Your Linux Server The Blue Team Way I spent years breaking into servers. Finding weak SSH configs. Exploiting outdated packages. Cracking weak passwords. Then I switched sides. Started &#8230;</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@rupalsinghal/i-used-git-wrong-for-years-634cb758ac9e" TAGS="dev,git">
+        <title>I Used Git Wrong for Years. What senior developers do differently&#8230;</title>
+        <desc>I Used Git Wrong for Years What senior developers do differently with Git For years, I thought I was good at Git. I could clone a repository. Create a branch. Commit my changes. Push. Open a pull &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://meetcyber.net/12-linux-and-equivalent-windows-commands-every-beginner-and-hacker-needs-to-know-e6f20f0b88ec?sk=53e0f57da7a026301aaae04339f9d41b" TAGS="dev,linux,windows">
+        <title>12 Linux and Equivalent Windows Commands Every Beginner and Hacker Needs to Know</title>
+        <desc>12 Linux and Equivalent Windows Commands Every Beginner and Hacker Needs to Know The same 12 commands ands process done on Kali and on Windows, side by side, with the security trick hiding inside &#8230;</desc>
+    </bookmark>
 </xbel>
