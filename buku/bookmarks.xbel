@@ -2235,4 +2235,16 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Stop Buying AI Agents. Start Building Harnesses.</title>
         <desc>&#8220;&#8221; is published by Andrii Tkachuk in Data Science Collective.</desc>
     </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/programmed-iq/giving-a-12b-local-model-total-freedom-running-microsofts-freehand-agent-on-ollama-d6a939a7b392" TAGS="agentic,ai,dev">
+        <title>Giving a 12B Local Model Total Freedom: Running Microsoft&#8217;s Freehand Agent on Ollama</title>
+        <desc>Freehand&#8217;s authors say it is built for frontier models, I ran it on a free, local one anyway.</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/@rosgluk/qwen-4-is-out-even-better-than-expected-run-it-on-your-gpu-4b3a63654d41" TAGS="ai,dev">
+        <title>Qwen 4 Is Out. Even Better Than Expected. Run It on Your GPU.</title>
+        <desc>250K context, over 8,000 tokens per second in prompt processing, and nearly 200 tokens per second in generation. All on a single RTX 5090.</desc>
+    </bookmark>
+    <bookmark href="https://levelup.gitconnected.com/google-elephant-goldfish-model-coding-agents-9d58312063f0?sk=dabed8f26237ceb6de1e6afa5d67c3da" TAGS="ai,dev">
+        <title>Google Elephant Goldfish Model: Coding Agent Truth</title>
+        <desc>Google open-sourced the Elephant-Goldfish Model for coding agents. Here is how separating deep context from stateless review fixes broken AI code generation.</desc>
+    </bookmark>
 </xbel>
