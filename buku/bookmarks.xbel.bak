@@ -2247,4 +2247,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Google Elephant Goldfish Model: Coding Agent Truth</title>
         <desc>Google open-sourced the Elephant-Goldfish Model for coding agents. Here is how separating deep context from stateless review fixes broken AI code generation.</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@shamim_ru/building-an-ai-native-development-lifecycle-a-practical-framework-guide-part-1-c622d4681dca?sk=bc5726d815ba28e5144461cb95a8a859" TAGS="ai,dev">
+        <title>Building an AI-Native development lifecycle: a practical framework guide, part 1</title>
+        <desc>Building an AI-Native development lifecycle: a practical framework guide, part 1 AI coding agents can now write code, run tests, refactor existing systems, and help with many other parts of software &#8230;</desc>
+    </bookmark>
 </xbel>
