@@ -2251,4 +2251,19 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Building an AI-Native development lifecycle: a practical framework guide, part 1</title>
         <desc>Building an AI-Native development lifecycle: a practical framework guide, part 1 AI coding agents can now write code, run tests, refactor existing systems, and help with many other parts of software &#8230;</desc>
     </bookmark>
+    <bookmark href="https://labweb.medica.ch/de-de/cdp#!/">
+        <title>Medica LabGUIDE</title>
+    </bookmark>
+    <bookmark href="https://pub.towardsai.net/claude-md-vs-skill-md-vs-mcp-modern-agent-stack-2026-explained-9be9c08974de?sk=c4c36f20858bfdd0267a9e6e0b03e592" TAGS="ai,claude,code,dev">
+        <title>CLAUDE.md vs SKILL.md vs MCP: Modern Agent Stack 2026</title>
+        <desc>Learn the difference between CLAUDE.md, SKILL.md, and MCP. Stop instruction bloat and organize your coding agent stack with clear rules, skills, and live tools.</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://uxplanet.org/how-to-turn-claude-code-into-a-design-god-288c6b3d1da7" TAGS="ai,claude,code,dev">
+        <title>How to Turn Claude Code Into a Design God - Freedium</title>
+        <desc>If you want not only to prevent Claude from creating AI slop but also to make it create truly memorable designs, this article is for you&#8230;</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/ai-engineering-simplified/ai-agents-are-much-simpler-than-you-think-heres-how-they-actually-work-aa9b485c05d9" TAGS="agentic,ai,dev">
+        <title>AI Agents Are Much Simpler Than You Think (Here&#8217;s How They Actually Work) - Freedium</title>
+        <desc>No jargon, no hype. How agents work, what they&#8217;re made of, and when you shouldn&#8217;t use one, in about 6 minutes.</desc>
+    </bookmark>
 </xbel>
