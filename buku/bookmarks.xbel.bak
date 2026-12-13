@@ -2266,4 +2266,20 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>AI Agents Are Much Simpler Than You Think (Here&#8217;s How They Actually Work) - Freedium</title>
         <desc>No jargon, no hype. How agents work, what they&#8217;re made of, and when you shouldn&#8217;t use one, in about 6 minutes.</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@UdaykiranEstari/skills-explained-in-under-10-minutes-5bda92fa47f3?sk=b8ab75440579534837a0e40ec954c112" TAGS="ai,dev,skills">
+        <title>Skills, Explained in Under 10 Minutes</title>
+        <desc>Skills, Explained in Under 10 Minutes How an AI Learns Your Way of Working Without Being Retrained Read the article for free here. One AI Topic a Day &#183; Day 3 When I started this series, I wanted &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/ai-engineering-simplified/8-free-github-repos-that-kill-the-boring-parts-of-your-job-most-people-still-do-these-tasks-0533f7686986" TAGS="dev,github">
+        <title>8 Free GitHub Repos That Kill the Boring Parts of Your Job</title>
+        <desc>Copying text out of PDFs, transcribing calls, pulling data from websites. Free, open-source tools already do all of it.</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://python.plainenglish.io/10-open-source-tools-that-feel-almost-too-good-to-be-free-152af3d4033e" TAGS="dev,tools">
+        <title>10 Open-Source Tools That Feel Almost Too Good to Be Free - Freedium</title>
+        <desc>Powerful software, surprisingly useful features, and absolutely no subscription required.</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/@JustSnehal/top-20-open-source-ai-projects-to-look-in-2027-ff9f1ef3fc09" TAGS="ai,dev">
+        <title>Top 20 Open-Source AI Projects to look in 2027 - Freedium</title>
+        <desc>The open-source AI landscape has shifted away from standalone chat wrappers. Here is a curated breakdown of the most-starred GitHub&#8230;</desc>
+    </bookmark>
 </xbel>
