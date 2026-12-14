@@ -2282,4 +2282,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Top 20 Open-Source AI Projects to look in 2027 - Freedium</title>
         <desc>The open-source AI landscape has shifted away from standalone chat wrappers. Here is a curated breakdown of the most-starred GitHub&#8230;</desc>
     </bookmark>
+    <bookmark href="https://blog.gopenai.com/build-a-multi-agent-router-with-langgraph-in-30-minutes-8ee979116b53?sk=6c7fb8526266d0caab2a999aa0a211e0" TAGS="agentic,ai,dev">
+        <title>Build a Multi-Agent Router with LangGraph in 30 Minutes</title>
+        <desc>Build a Multi-Agent Router with LangGraph in 30 Minutes Series: Agentic AI &#8212; From Zero to Production | Post #3 In Post #1, you learned what an AI agent actually is &#8212; a brain (LLM) plus tools &#8230;</desc>
+    </bookmark>
 </xbel>

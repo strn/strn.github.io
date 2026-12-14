@@ -2286,4 +2286,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Build a Multi-Agent Router with LangGraph in 30 Minutes</title>
         <desc>Build a Multi-Agent Router with LangGraph in 30 Minutes Series: Agentic AI &#8212; From Zero to Production | Post #3 In Post #1, you learned what an AI agent actually is &#8212; a brain (LLM) plus tools &#8230;</desc>
     </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/ai-engineering-simplified/12-ai-agent-harness-components-every-developer-must-know-9bcdeb2f4479" TAGS="agentic,ai,dev">
+        <title>12 AI Agent Harness Components Every Developer Must Know: A Complete Guide - Freedium</title>
+        <desc>The model is the brain. Everything else that makes an agent finish real work is the harness. Here is every part, what breaks without it&#8230;</desc>
+    </bookmark>
 </xbel>
