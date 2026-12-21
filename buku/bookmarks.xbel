@@ -2298,4 +2298,12 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Media center for Dune HD and R_volution players (Amlogic S928X and S905X4) with Dolby Vision profile 7 FEL and 3D Blu-ray (MVC) playback</title>
         <desc>Media center for Dune HD and R_volution players (Amlogic S928X and S905X4) with Dolby Vision profile 7 FEL and 3D Blu-ray (MVC) playback - djnice/cinefuze</desc>
     </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://medium.com/@mehulpratapsingh/googles-okf-open-knowledge-format-a-complete-practical-guide-3852395b7bb4" TAGS="ai,dev,okf,rag">
+        <title>Google&#8217;s OKF -Open Knowledge Format: A Complete Practical Guide - Freedium</title>
+        <desc>A hands-on OKF v0.3 walkthrough: build a knowledge bundle, read and validate it in Python, track provenance, and decide where RAG still&#8230;</desc>
+    </bookmark>
+    <bookmark href="https://freedium-mirror.cfd/https://python.plainenglish.io/10-underrated-developer-tools-that-deserve-more-attention-fd8fb403265b" TAGS="dev,tools">
+        <title>10 Underrated Developer Tools That Deserve More Attention - Freedium</title>
+        <desc>Not every useful developer tool needs to be popular. Some of the best ones quietly solve problems that can waste hours of your time.</desc>
+    </bookmark>
 </xbel>
