@@ -2306,4 +2306,8 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>10 Underrated Developer Tools That Deserve More Attention - Freedium</title>
         <desc>Not every useful developer tool needs to be popular. Some of the best ones quietly solve problems that can waste hours of your time.</desc>
     </bookmark>
+    <bookmark href="https://medium.com/@abcubed3/bridge-the-gap-between-ai-agents-and-everyday-context-with-open-knowledge-format-and-okf-go-0e0a2f671bb8" TAGS="ai,dev,okf">
+        <title>Bridge the Gap Between AI Agents and Everyday Context, with Open Knowledge Format and OKF-go tools</title>
+        <desc>Bridge the Gap Between AI Agents and Everyday Context, with Open Knowledge Format and OKF-go tools Stop using arbitrary vector chunks. Learn how OKF and the new okf-go CLI enable deterministic &#8230;</desc>
+    </bookmark>
 </xbel>
