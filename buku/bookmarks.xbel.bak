@@ -2310,4 +2310,20 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>Bridge the Gap Between AI Agents and Everyday Context, with Open Knowledge Format and OKF-go tools</title>
         <desc>Bridge the Gap Between AI Agents and Everyday Context, with Open Knowledge Format and OKF-go tools Stop using arbitrary vector chunks. Learn how OKF and the new okf-go CLI enable deterministic &#8230;</desc>
     </bookmark>
+    <bookmark href="https://medium.com/data-science-collective/granite-docling-v2-rag-revolutionize-complex-data-extraction-open-source-1025fd14dad3" TAGS="ai,dev,ocr,pdf,rag">
+        <title>Granite Docling V2 + RAG: Revolutionize Complex Data Extraction (Open-Source)</title>
+        <desc>Granite Docling V2 + RAG: Revolutionize Complex Data Extraction (Open-Source) On November 30, 2026, IBM&#8217;s Docling team announced Granite Docling V2, two compact vision-language models that convert &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/@shravani14100/real-world-ai-engineering-interview-questions-rag-agents-evals-scale-cce1f29d07f6" TAGS="ai,dev,interview">
+        <title>Real-World AI Engineering Interview Questions (RAG, Agents, Evals &amp; Scale) | by Shravani | Nov, 2026 | Medium</title>
+        <desc>Real-World AI Engineering Interview Questions (RAG, Agents, Evals &amp; Scale) What interviewers ask after &#8220;I&#8217;d use RAG,&quot; what they&#8217;re really testing, and the checklist I&#8217;d use to &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://meetcyber.net/6-nmap-commands-that-reveal-everything-a-server-is-trying-to-hide-576c726096c7?sk=98eaf28c9db788caccbc9b55e866c254" TAGS="dev">
+        <title>6 Nmap Commands That Reveal Everything a Server Is Trying to Hide</title>
+        <desc>6 Nmap Commands That Reveal Everything a Server Is Trying to Hide Software and more &#8212; including details of security holes. Discover what Nmap (and its scripts) can find out about one IP address &#8212; &#8230;</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/beyond-localhost/devops-skills-to-learn-in-2027-what-still-matters-when-ai-writes-the-pipeline-0cd1e1ed2c87?sk=792b1bb87e56cd206f852ae1821a5834" TAGS="dev,devops">
+        <title>DevOps Skills to Learn in 2027 (AI Era Roadmap)</title>
+        <desc>The six DevOps skills that matter in 2027, from AI agent guardrails to Terraform plan review, each with a hands-on project and a 90-day roadmap.</desc>
+    </bookmark>
 </xbel>
