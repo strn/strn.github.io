@@ -2326,4 +2326,12 @@ Bandit, pip-audit, and Semgrep. No more manual audits. No more occasional scans.
         <title>DevOps Skills to Learn in 2027 (AI Era Roadmap)</title>
         <desc>The six DevOps skills that matter in 2027, from AI agent guardrails to Terraform plan review, each with a hands-on project and a 90-day roadmap.</desc>
     </bookmark>
+    <bookmark href="https://levelup.gitconnected.com/structuring-200-million-messy-pdfs-with-ai-agents-7787e975d8cc?sk=14b48b0c2e0a74b4edb2ff59197d6151" TAGS="agentic,ai,dev,pdf">
+        <title>Structuring 200 Million Messy PDFs With AI Agents</title>
+        <desc>&#8220;&#8221; is published by Fareed Khan in Level Up Coding.</desc>
+    </bookmark>
+    <bookmark href="https://medium.com/@shivani_writes/16-advanced-ai-engineering-concepts-you-should-know-before-2027-9557c24d0360?sk=42676db3613fb7f5e5b0dd29d8e8cdd4" TAGS="ai,dev">
+        <title>16 Advanced AI Engineering Concepts You Should Know Before 2027</title>
+        <desc>&#8220;&#8221; is published by Shivani Writes in Let&#8217;s Code Future.</desc>
+    </bookmark>
 </xbel>
